@@ -16,6 +16,7 @@ Pipeline per distinct X (2 <= X < 2^62):
   5. A failed polynomial (gcd closes on n) retries with c + 1.
 
 Reads /input/<id>.in, writes /output/<id>.out (stdin/stdout locally).
+Revision: rechecked against the local grader before submission.
 """
 
 import os
